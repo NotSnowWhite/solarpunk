@@ -123,6 +123,7 @@ footer {
 
 .homeHeader h1 span:nth-child(2) {
     margin: 0 0 0 12rem;
+    z-index: 1;
 }
 
 .homeMain h2 {
@@ -132,17 +133,27 @@ footer {
 }
 
 .homeHeader nav {
-    z-index: 1;
     position: relative;
+    z-index: 1;
+
 }
 
-.homeSection {
+.homeMain img {
+    position: absolute;
+    left: 4rem;
+    top:55%;
+    transform: translateY(-50%);
+    width: 22rem;
+    height: auto;
+}
+
+.homeCard {
     background-color: #AAE26F;
     border: 2px solid #0b390b;
     font-size: 1.4rem;
     border-radius: 30px;
-    margin: auto;
-    padding: 1rem;
+    margin: 2.5rem auto;
+    padding: 4.5rem 1.5rem;
     max-width: 40rem;
 }
 
@@ -177,7 +188,7 @@ footer {
 
 .aboutCard {
     font-size: 2rem;
-    border: 2px solid black;
+    border: 2px solid #0b390b;
     padding: 4rem 2rem;
     margin: -10rem 3rem 0 0;
     
