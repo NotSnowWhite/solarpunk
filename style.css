@@ -110,6 +110,8 @@ footer {
     grid-area: main;
     display: flex;
     flex-direction: column;
+    position: relative;
+
 }
 
 .homeHeader h1 {
@@ -135,13 +137,12 @@ footer {
 .homeHeader nav {
     position: relative;
     z-index: 1;
-
 }
 
 .homeMain img {
     position: absolute;
     left: 4rem;
-    top:55%;
+    top:40%;
     transform: translateY(-50%);
     width: 22rem;
     height: auto;
@@ -207,4 +208,50 @@ footer {
     border: 2px solid #0b390b;
     padding: 4rem 2rem;
     margin: -10rem 3rem 0 0;
+}
+
+/* || Products */
+
+
+/* ||Contacts */
+.contact {
+    grid-template-rows: auto 1fr auto;
+    height: 100vh;
+    min-height: 0;
+}
+
+.contactHeader h1 {
+    font-size: 6rem;
+    display: flex;
+    justify-content: start;
+    margin: 0 6rem;
+}
+
+.contactMain {
+    grid-area: main;
+    position: relative;
+}
+
+.contactMain img {
+    grid-column: 2;
+    top: 35%;
+    left: 3rem;
+    transform: translateY(-50%);
+    position: absolute;
+    width: 40%;
+    height: auto;
+}
+
+.contactForm {
+    grid-column: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40vw;
+    font-size: 1.6rem;
+    border: 2px solid #0b390b;
+    border-radius: 30px;
+    padding: 4rem 2rem;
+    margin:2rem 4rem;
 }

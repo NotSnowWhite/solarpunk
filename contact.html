@@ -11,8 +11,8 @@
     <title>Solarpunk | Contact</title>
 </head>
 
-<body>
-    <header>
+<body class="contact">
+    <header class="contactHeader">
     <nav>
         <ul>
             <li><a href="home.html">Home</a></li>
@@ -21,9 +21,25 @@
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
+    <h1>Contact Us</h1>
     </header>
-    <main>
-        <h1>Solarpunk 3:</h1>
+    <main class="contactMain">
+        <img src="assets/images/tree.png" alt="Peas growing in a lightbulb">
+        <form class="contactForm">
+            <label for="firstName">Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+        
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
     </main>
     <footer>
         <p>&copy; 2026 Solarpunk Future Catalogue. All rights reserved.</p>
