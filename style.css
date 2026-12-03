@@ -1,0 +1,99 @@
+/* || Universal */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #d0e1dc;
+    color: #0b390b;
+    font-family: "gugi";
+    display: grid;
+    grid-template-areas: 
+        "nav"
+        "main"
+        "footer";
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+nav {
+    grid-area: nav;
+}
+
+nav ul {
+    list-style: none;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: end;
+    margin: 12px;
+    padding: 15px;
+    gap: 4rem;
+}
+
+nav a {
+    background-color: #fdf0e6;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+h1 {
+    font-family: "Moirai One";
+
+}
+
+h2 {
+    font-family: "Gveret Levin";
+
+}
+
+footer {
+    grid-area: footer;
+    background-color: #F1C36E;
+}
+
+/*||Home */
+.homeMain {
+    grid-area: main;
+    display: flex;
+    justify-content: start;
+    gap: 1rem;
+    align-items: center;
+    flex-direction:column;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.homeMain h1 {
+    font-size: 10.2rem;
+}
+
+.homeMain h2 {
+    font-size: 2.4rem;
+    margin-top: 4rem;
+}
+
+.button {
+    background-color: #AAE26F;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 1rem;
+    margin-top: 2.5rem;
+    border-radius: 50px;
+}
+
+/* || About */
+
+.aboutHeader h1 {
+}
+
+.aboutMain {
+
+}
+
+.aboutMain h1 {
+    font-size: 10px;
+}
