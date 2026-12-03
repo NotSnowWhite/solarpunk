@@ -65,6 +65,9 @@ footer {
     "header"
     "main";
     grid-template-rows: 200px 1fr;
+    background-image:
+        radial-gradient(ellipse at 50% 54%, rgba(253, 240, 230, 0.92) 0%, rgba(208, 225, 220, 0.28) 35%, transparent 68%),
+        linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 55%, #fdf0e6 100%);
 }
 
 .landingHeader {
@@ -104,6 +107,9 @@ footer {
 /* || Home */
 .home {
     grid-template-rows: auto 1fr auto;
+    background-image:
+        radial-gradient(ellipse at 18% 55%, rgba(170, 226, 111, 0.2), transparent 42%),
+        linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
 }
 
 .homeMain {
@@ -164,6 +170,9 @@ footer {
     height: 100vh;
     min-height: 0;
     overflow: hidden;
+    background-image:
+        radial-gradient(ellipse at 32% 55%, rgba(241, 195, 110, 0.2), transparent 44%),
+        linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 72%, #fdf0e6 100%);
 }
 
 .aboutHeader h1 {
@@ -211,6 +220,11 @@ footer {
 }
 
 /* || Products */
+ .products {
+    background-image:
+        radial-gradient(ellipse at 82% 18%, rgba(170, 226, 111, 0.16), transparent 45%),
+        linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
+}
 
 
 /* ||Contacts */
@@ -219,6 +233,9 @@ footer {
     height: 100vh;
     min-height: 0;
     overflow: hidden;
+    background-image:
+        radial-gradient(ellipse at 80% 52%, rgba(241, 195, 110, 0.18), transparent 42%),
+        linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
 }
 
 .contactHeader h1 {
