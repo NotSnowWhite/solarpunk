@@ -10,16 +10,20 @@ body {
     color: #0b390b;
     font-family: "gugi";
     display: grid;
-    grid-template-areas: 
-        "nav"
+        grid-template-areas: 
+        "header"
         "main"
         "footer";
-    grid-template-rows: auto 1fr auto;
     min-height: 100vh;
 }
 
+header {
+    grid-area: header;
+}
+
 nav {
-    grid-area: nav;
+    width: fit-content;
+    justify-self: end;
 }
 
 nav ul {
@@ -56,6 +60,10 @@ footer {
 }
 
 /*||Home */
+.home {
+    grid-template-rows: auto 1fr auto;
+}
+
 .homeMain {
     grid-area: main;
     display: flex;
@@ -86,14 +94,33 @@ footer {
 }
 
 /* || About */
+.about {
+    grid-template-rows: auto 1fr auto;
+}
 
 .aboutHeader h1 {
+    font-size: 6rem;
+    display: flex;
+    flex-direction: column;
+    margin: -4rem 0 0 6rem;
+}
+
+.aboutHeader h1 span:last-child {
+    margin: -2rem 0 0 4rem;
 }
 
 .aboutMain {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .5fr);
+    align-items: center;
 
 }
 
-.aboutMain h1 {
-    font-size: 10px;
+.aboutCard {
+    font-size: 2rem;
+    border: 2px solid black;
+    padding: 6rem 2rem;
+    margin: -10rem 3rem 0 0;
+    
 }
