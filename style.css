@@ -160,6 +160,9 @@ footer {
 /* || About */
 .about {
     grid-template-rows: auto 1fr auto;
+    height: 100vh;
+    min-height: 0;
+    overflow: hidden;
 }
 
 .aboutHeader h1 {
@@ -183,13 +186,25 @@ footer {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, .5fr);
     align-items: center;
+    position: relative;
+    min-height: 0;
+}
 
+.aboutMain img {
+    position: absolute;
+    top: 50%;
+    left: 12rem;
+    transform: translateY(-40%);
+    object-fit: contain;
+    width: auto;
+    height: 50rem;
+    max-width: 45%;
 }
 
 .aboutCard {
-    font-size: 2rem;
+    grid-column: 2;
+    font-size: 1.6rem;
     border: 2px solid #0b390b;
     padding: 4rem 2rem;
     margin: -10rem 3rem 0 0;
-    
 }
