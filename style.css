@@ -215,15 +215,16 @@ footer {
 
 /* ||Contacts */
 .contact {
-    grid-template-rows: auto 1fr auto;
+    grid-template-rows: auto minmax(0, 1fr) auto;
     height: 100vh;
     min-height: 0;
+    overflow: hidden;
 }
 
 .contactHeader h1 {
     font-size: 6rem;
     display: flex;
-    justify-content: start;
+    justify-content: center;
     margin: 0 6rem;
 }
 
@@ -233,25 +234,53 @@ footer {
 }
 
 .contactMain img {
-    grid-column: 2;
-    top: 35%;
-    left: 3rem;
+    top: 44%;
     transform: translateY(-50%);
     position: absolute;
-    width: 40%;
+    width: 45%;
     height: auto;
+    opacity: 0.8;
 }
 
 .contactForm {
-    grid-column: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     width: 40vw;
-    font-size: 1.6rem;
+    font-size: 1.2rem;
     border: 2px solid #0b390b;
     border-radius: 30px;
-    padding: 4rem 2rem;
-    margin:2rem 4rem;
+    padding: 3rem 2rem;
+    margin: 4rem auto 2rem auto;
+    position: relative;
+    z-index: 1;
+}
+
+.contactForm input,
+.contactForm textarea {
+    background-color: #fdf0e6;
+    width: 100%;
+}
+
+.contactForm input,
+.contactForm textarea {
+    border: 2px solid #0b390b;
+    border-radius: 30px;
+    padding: .5rem;
+    margin: .8rem 0;
+}
+
+.contactForm textarea {
+    min-height: 4rem;
+    resize: none;
+}
+
+.contactForm button {
+    background-color: #AAE26F;
+    border: 2px solid #0b390b;
+    border-radius: 30px;
+    padding: .5rem 2rem;
+    margin-top: .5rem;
+    font-size: 1rem;
 }
