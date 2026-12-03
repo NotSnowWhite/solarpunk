@@ -85,10 +85,12 @@ footer {
     align-items: center;
     flex-direction:column;
     text-align: center;
+    gap: 4rem;
 }
 
 .landingMain h2 {
     font-size: 2.4rem;
+    margin-top: 4rem;
 }
 
 .button {
@@ -96,7 +98,6 @@ footer {
     text-decoration: none;
     font-size: 1.2rem;
     padding: 1rem;
-    margin-top: 2.5rem;
     border-radius: 50px;
 }
 
@@ -108,12 +109,41 @@ footer {
 .homeMain {
     grid-area: main;
     display: flex;
-    justify-content: start;
-    gap: 1rem;
-    align-items: center;
-    flex-direction:column;
-    text-align: center;
-    margin-top: 2rem;
+    flex-direction: column;
+}
+
+.homeHeader h1 {
+    font-size: 6rem;
+    display: flex;
+    flex-direction: column;
+    align-self: start;
+    line-height: 1;
+    margin: -4rem 0 0 6rem
+}
+
+.homeHeader h1 span:nth-child(2) {
+    margin: 0 0 0 12rem;
+}
+
+.homeMain h2 {
+    font-size: 2rem;
+    margin: 7rem 0 0 0;
+    align-self: center;
+}
+
+.homeHeader nav {
+    z-index: 1;
+    position: relative;
+}
+
+.homeSection {
+    background-color: #AAE26F;
+    border: 2px solid #0b390b;
+    font-size: 1.4rem;
+    border-radius: 30px;
+    margin: auto;
+    padding: 1rem;
+    max-width: 40rem;
 }
 
 /* || About */
@@ -128,13 +158,13 @@ footer {
     margin: -4rem 0 0 6rem;
 }
 
+.aboutHeader h1 span:last-child {
+    margin: -2rem 0 0 4rem;
+}
+
 .aboutHeader nav {
     position: relative;
     z-index: 1;
-}
-
-.aboutHeader h1 span:last-child {
-    margin: -2rem 0 0 4rem;
 }
 
 .aboutMain {
