@@ -28,19 +28,19 @@ nav {
 
 nav ul {
     list-style: none;
-    font-size: 1.1rem;
+    font-size: .8rem;
     display: flex;
     justify-content: end;
-    margin: 12px;
-    padding: 15px;
-    gap: 4rem;
+    margin: 9px;
+    padding: 12px;
+    gap: 3rem;
 }
 
 nav a {
     background-color: #fdf0e6;
     text-decoration: none;
-    padding: 12px;
-    margin: 5px;
+    padding: 10px;
+    margin: 2px;
     border-radius: 5px;
 }
 
@@ -57,6 +57,7 @@ h2 {
 footer {
     grid-area: footer;
     background-color: #F1C36E;
+    font-size: .75rem;
 }
 
 /*||Landing */
@@ -77,7 +78,7 @@ footer {
 
 .landingHeader h1 {
     font-family: Audiowide;
-    font-size: 10rem;
+    font-size: 8rem;
     margin-top: 8rem;
 }
 
@@ -92,14 +93,14 @@ footer {
 }
 
 .landingMain h2 {
-    font-size: 2.4rem;
+    font-size: 2rem;
     margin-top: 4rem;
 }
 
 .button {
     background-color: #AAE26F;
     text-decoration: none;
-    font-size: 1.2rem;
+    font-size: 1rem;
     padding: 1rem;
     border-radius: 50px;
 }
@@ -121,22 +122,22 @@ footer {
 }
 
 .homeHeader h1 {
-    font-size: 6rem;
+    font-size: 4.5rem;
     display: flex;
     flex-direction: column;
     align-self: start;
     line-height: 1;
-    margin: -4rem 0 0 6rem
+    margin: -3rem 0 0 4.7rem
 }
 
 .homeHeader h1 span:nth-child(2) {
-    margin: 0 0 0 12rem;
+    margin: 0 0 0 9rem;
     z-index: 1;
 }
 
 .homeMain h2 {
-    font-size: 2rem;
-    margin: 7rem 0 0 0;
+    font-size: 1.5rem;
+    margin: 5rem 0 0 0;
     align-self: center;
 }
 
@@ -150,18 +151,19 @@ footer {
     left: 4rem;
     top:40%;
     transform: translateY(-50%);
-    width: 22rem;
+    width: 16.5rem;
     height: auto;
 }
 
 .homeCard {
     background-color: #AAE26F;
-    border: 2px solid #0b390b;
-    font-size: 1.4rem;
-    border-radius: 30px;
-    margin: 2.5rem auto;
-    padding: 4.5rem 1.5rem;
-    max-width: 40rem;
+    border: 1.7px solid #0b390b;
+    font-size: 1.06rem;
+    border-radius: 25px;
+    margin: 1.7rem auto;
+    padding: 3.5rem 1rem;
+    max-width: 30rem;
+    line-height: 1.3;
 }
 
 /* || About */
@@ -214,8 +216,8 @@ footer {
 .aboutCard {
     grid-column: 2;
     font-size: 1.6rem;
-    border: 2px solid #0b390b;
-    padding: 4rem 2rem;
+    border: 1.7px solid #0b390b;
+    padding: 4rem 3rem;
     margin: -10rem 3rem 0 0;
 }
 
@@ -266,7 +268,7 @@ footer {
     justify-content: center;
     width: 40vw;
     font-size: 1.2rem;
-    border: 2px solid #0b390b;
+    border: 1.7px solid #0b390b;
     border-radius: 30px;
     padding: 3rem 2rem;
     margin: 4rem auto 2rem auto;
@@ -282,7 +284,7 @@ footer {
 
 .contactForm input,
 .contactForm textarea {
-    border: 2px solid #0b390b;
+    border: 1.7px solid #0b390b;
     border-radius: 30px;
     padding: .5rem;
     margin: .8rem 0;
@@ -295,7 +297,7 @@ footer {
 
 .contactForm button {
     background-color: #AAE26F;
-    border: 2px solid #0b390b;
+    border: 1.7px solid #0b390b;
     border-radius: 30px;
     padding: .5rem 2rem;
     margin-top: .5rem;
