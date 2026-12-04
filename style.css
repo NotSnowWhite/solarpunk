@@ -58,6 +58,8 @@ footer {
     grid-area: footer;
     background-color: #F1C36E;
     font-size: .75rem;
+    position: relative;
+    bottom: 0;
 }
 
 /*||Landing */
