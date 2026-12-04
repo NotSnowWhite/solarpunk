@@ -256,7 +256,7 @@ footer {
     top: 44%;
     transform: translateY(-50%);
     position: absolute;
-    width: 33.75%;
+    width: 45%;
     height: auto;
     opacity: 0.8;
 }
@@ -267,10 +267,10 @@ footer {
     align-items: center;
     justify-content: center;
     width: 30vw;
-    font-size: .09rem;
+    font-size: .9rem;
     border: 1.7px solid #0b390b;
     border-radius: 30px;
-    padding: 2.25rem 1.5rem;
+    padding: 2rem 1.5rem;
     margin: 3rem auto 1.5rem auto;
     position: relative;
     z-index: 1;
