@@ -6,7 +6,7 @@ const products = {
             { src: "assets/images/umbrellaPorchUpdated.png", alt: "Garden-covered umbrella displayed on a patio" },
             { src: "assets/images/rainUpdated.png", alt: "Person using the green garden umbrella in the rain" },
             { src: "assets/images/walkingUpdated.png", alt: "Person walking beneath the garden umbrella" },
-            { src: "assets/images/swingUpdated.png", alt: "View of the umbrella on a swing" }
+            { src: "assets/images/swingupdated.png", alt: "View of the umbrella on a swing" }
         ]
     },
     "grow-light": {
