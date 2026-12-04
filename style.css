@@ -115,14 +115,16 @@ footer {
 
 .homeHeader,
 .aboutHeader,
-.contactHeader {
+.contactHeader,
+.productsHeader {
     display: flex;
     flex-direction: column;
 }
 
 .homeHeader nav,
 .aboutHeader nav,
-.contactHeader nav {
+.contactHeader nav,
+.productsHeader nav {
     order: -1;
     align-self: flex-end;
 }
@@ -236,12 +238,235 @@ footer {
 }
 
 /* || Products */
- .products {
+.products {
+    grid-template-rows: auto 1fr auto;
     background-image:
         radial-gradient(ellipse at 82% 18%, rgba(170, 226, 111, 0.16), transparent 45%),
         linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
 }
 
+.productsHeader nav {
+    position: relative;
+    z-index: 1;
+}
+
+.productsHeader h1 {
+    display: flex;
+    flex-direction: column;
+    font-size: 4.5rem;
+    line-height: 1;
+    margin: -3rem 0 0 4.5rem;
+}
+
+.productsHeader h1 span:last-child {
+    margin: -.5rem 0 0 1.75rem;
+}
+
+.productsMain {
+    grid-area: main;
+    width: min(100% - 3rem, 82rem);
+    margin: 0 auto;
+    padding: 1.5rem 0 3rem;
+}
+
+.productsIntro {
+    margin-bottom: 1.25rem;
+    font-size: 1rem;
+}
+
+.productGallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.productTile {
+    position: relative;
+    display: block;
+    min-width: 0;
+    min-height: clamp(18rem, 30vw, 26rem);
+    padding: 0;
+    overflow: hidden;
+    border: 1.7px solid #0b390b;
+    border-radius: 6px;
+    background: #fdf0e6;
+    color: #fff;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    isolation: isolate;
+}
+
+.productTile:nth-child(1),
+.productTile:nth-child(4) {
+    grid-column: span 1;
+}
+
+.productTile:nth-child(2),
+.productTile:nth-child(3) {
+    grid-column: span 2;
+}
+
+.productTile img {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 350ms ease;
+}
+
+.productTile::after {
+    position: absolute;
+    z-index: -1;
+    inset: 30% 0 0;
+    background: linear-gradient(transparent, rgba(11, 57, 11, 0.9));
+    content: "";
+}
+
+.productTile:hover img,
+.productTile:focus-visible img {
+    transform: scale(1.035);
+}
+
+.productTile:focus-visible {
+    outline: 3px solid #0b390b;
+    outline-offset: 3px;
+}
+
+.productTileCaption {
+    position: absolute;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    left: 1.25rem;
+    display: grid;
+    gap: 0.4rem;
+}
+
+.productIndex,
+.productTileAction,
+.productDialogEyebrow {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+}
+
+.productTileName {
+    font-family: "Gugi", sans-serif;
+    font-size: 1.3rem;
+}
+
+.productTileAction {
+    color: #dceab7;
+}
+
+.productDialog {
+    width: min(92vw, 72rem);
+    max-width: none;
+    max-height: 92vh;
+    padding: 0;
+    overflow: auto;
+    border: 1.7px solid #0b390b;
+    border-radius: 8px;
+    background: #d0e1dc;
+    color: #0b390b;
+}
+
+.productDialog::backdrop {
+    background: rgba(8, 24, 18, 0.72);
+    backdrop-filter: blur(4px);
+}
+
+.productDialogLayout {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(15rem, 0.8fr);
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem;
+}
+
+.productDialogMedia {
+    min-width: 0;
+}
+
+.productDialogHero {
+    display: block;
+    width: 100%;
+    height: min(58vh, 38rem);
+    object-fit: contain;
+    background: #fdf0e6;
+}
+
+.productThumbnails {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.6rem;
+    margin-top: 0.6rem;
+}
+
+.productThumbnail {
+    height: 6rem;
+    padding: 0;
+    overflow: hidden;
+    border: 1.5px solid #789181;
+    border-radius: 4px;
+    background: #fdf0e6;
+    cursor: pointer;
+}
+
+.productThumbnail[aria-pressed="true"] {
+    border: 3px solid #0b390b;
+}
+
+.productThumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.productDialogDetails {
+    padding: 1rem 2rem 1rem 0;
+}
+
+.productDialogDetails h2 {
+    margin: 0.75rem 0 1rem;
+    font-size: 1.8rem;
+}
+
+.productDialogDetails p:last-child {
+    line-height: 1.6;
+}
+
+.productDialogClose {
+    position: absolute;
+    z-index: 1;
+    top: 0.75rem;
+    right: 0.75rem;
+    display: grid;
+    width: 2.5rem;
+    aspect-ratio: 1;
+    place-items: center;
+    border: 1.5px solid #0b390b;
+    border-radius: 50%;
+    background: #aae26f;
+    color: #0b390b;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.visuallyHidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
 
 /* ||Contacts */
 .contact {
@@ -316,4 +541,286 @@ footer {
     padding: .37rem 1.5rem;
     margin-top: .36rem;
     font-size: .75rem;
+}
+
+/* || Responsive layouts */
+@media (max-width: 900px) {
+    nav ul {
+        gap: 1.25rem;
+    }
+
+    .homeHeader h1 {
+        font-size: 3.75rem;
+        margin-left: 3rem;
+    }
+
+    .homeHeader h1 span:nth-child(2) {
+        margin-left: 6rem;
+    }
+
+    .aboutHeader h1,
+    .contactHeader h1 {
+        font-size: 3.75rem;
+        margin-left: 3rem;
+        margin-right: 3rem;
+    }
+
+    .aboutHeader h1 span:last-child {
+        margin-left: 2rem;
+    }
+
+    .aboutMain img {
+        left: 5rem;
+        max-width: 40%;
+    }
+
+    .aboutCard {
+        margin-right: 1.5rem;
+        padding: 2.5rem 1.5rem;
+    }
+
+    .contactForm {
+        width: 42vw;
+        margin-right: 3rem;
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 760px) {
+    nav {
+        align-self: stretch;
+        width: 100%;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.5rem 0.75rem;
+        margin: 0.5rem;
+        padding: 0.5rem;
+        font-size: 0.75rem;
+    }
+
+    nav a {
+        display: block;
+        margin: 0;
+        padding: 0.6rem;
+    }
+
+    .landing {
+        min-height: 100svh;
+        grid-template-rows: auto minmax(0, 1fr);
+    }
+
+    .landingHeader h1 {
+        font-size: 5rem;
+        margin: 2rem 1rem 0;
+    }
+
+    .landingMain {
+        gap: 2rem;
+        padding: 1.5rem;
+    }
+
+    .landingMain h2 {
+        margin-top: 0;
+        font-size: 1.5rem;
+    }
+
+    .home {
+        min-height: 100svh;
+        grid-template-rows: auto minmax(0, 1fr) auto;
+    }
+
+    .homeHeader h1 {
+        margin: 0.75rem 1rem 0;
+        font-size: 3.25rem;
+    }
+
+    .homeHeader h1 span:nth-child(2) {
+        margin-left: 4rem;
+    }
+
+    .homeMain {
+        min-height: 0;
+        padding: 1rem;
+    }
+
+    .homeMain h2 {
+        margin-top: 1.5rem;
+        font-size: 1.25rem;
+    }
+
+    .homeMain img {
+        position: relative;
+        top: auto;
+        left: auto;
+        align-self: flex-start;
+        width: min(14rem, 55vw);
+        margin-top: -1rem;
+        transform: none;
+    }
+
+    .homeCard {
+        width: min(100%, 34rem);
+        margin: 1rem auto;
+        padding: 1.5rem 1rem;
+        font-size: 0.95rem;
+    }
+
+    .about {
+        height: auto;
+        min-height: 100svh;
+        overflow: visible;
+        grid-template-rows: auto 1fr auto;
+    }
+
+    .aboutHeader h1 {
+        margin: 0.75rem 1rem 0;
+        font-size: 3.25rem;
+    }
+
+    .aboutHeader h1 span:last-child {
+        margin: -0.75rem 0 0 1.5rem;
+    }
+
+    .aboutMain {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .aboutMain img {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(80vw, 24rem);
+        height: 40vh;
+        max-width: 100%;
+        justify-self: center;
+        transform: none;
+    }
+
+    .aboutCard {
+        grid-column: 1;
+        margin: 0;
+        padding: 1.5rem;
+        font-size: 1rem;
+    }
+
+    .productsHeader h1 {
+        margin: 0.75rem 1rem 1rem;
+        font-size: 3rem;
+    }
+
+    .productsMain {
+        width: min(100% - 2rem, 82rem);
+        padding: 1rem 0 2rem;
+    }
+
+    .productGallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .productTile:nth-child(n) {
+        grid-column: span 1;
+        min-height: 18rem;
+    }
+
+    .productDialogLayout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        padding: 0.75rem;
+    }
+
+    .productDialogHero {
+        height: 42vh;
+    }
+
+    .productDialogDetails {
+        padding: 0.5rem 0.75rem 1rem;
+    }
+
+    .contact {
+        height: auto;
+        min-height: 100svh;
+        overflow: visible;
+        grid-template-rows: auto 1fr auto;
+    }
+
+    .contactHeader h1 {
+        justify-content: center;
+        margin: 0.75rem 1rem;
+        font-size: 3.25rem;
+    }
+
+    .contactMain {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+        padding: 1rem;
+    }
+
+    .contactMain img {
+        position: relative;
+        top: auto;
+        width: min(75%, 22rem);
+        height: 35vh;
+        grid-column: 1;
+        grid-row: 1;
+        object-fit: contain;
+        transform: none;
+    }
+
+    .contactForm {
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: end;
+        width: min(88%, 28rem);
+        margin: 2rem 0 1rem;
+        padding: 1.25rem;
+        font-size: 0.9rem;
+        background: #fdf0e6;
+    }
+}
+
+@media (max-width: 480px) {
+    .landingHeader h1 {
+        font-size: 3.25rem;
+    }
+
+    .homeHeader h1,
+    .aboutHeader h1,
+    .contactHeader h1,
+    .productsHeader h1 {
+        font-size: 2.5rem;
+    }
+
+    .homeHeader h1 span:nth-child(2) {
+        margin-left: 2.5rem;
+    }
+
+    .aboutHeader h1 span:last-child {
+        margin-left: 1rem;
+    }
+
+    .productGallery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .productTile:nth-child(n) {
+        min-height: 20rem;
+    }
+
+    .contactForm {
+        width: 100%;
+        margin-top: 1rem;
+        padding: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .productTile img {
+        transition: none;
+    }
 }
