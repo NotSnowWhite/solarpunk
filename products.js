@@ -23,20 +23,20 @@ const products = {
         title: "Puppy Plant",
         description: "Who doesn't love a helpful pal? Meet the Puppy Plant, your cute new companion sure to brighten your day and your space! Puppy Plant just needs a regular spritz of water to stay nice and green, and giving it a trim also serves a tasty snack. Plus, it has a light to brighten up your space!",
         images: [
-            { src: "assets/images/DogLightOn.jpg", alt: "Puppy-shaped planter illuminated with its grow light" },
-            { src: "assets/images/dog1.jpg", alt: "Puppy planter viewed from the front" },
-            { src: "assets/images/dog2.jpg", alt: "Puppy planter with its sprouts growing" },
-            { src: "assets/images/dog3.jpg", alt: "Puppy planter viewed from another angle" }
+            { src: "assets/images/DogLightOn.png", alt: "Puppy-shaped planter illuminated with its grow light" },
+            { src: "assets/images/dog1.png", alt: "Puppy planter viewed from the front" },
+            { src: "assets/images/dog2.png", alt: "Puppy planter with its sprouts growing" },
+            { src: "assets/images/dog3.png", alt: "Puppy planter viewed from another angle" }
         ]
     },
     "keyboard-planter": {
         title: "Keyboard Planter",
         description: "Transform your workspace with the Keyboard Planter! This unique item combines the functionality of a keyboard with the beauty of a garden. Watch as your favorite plants grow from the keys, creating a living, breathing piece of art on your desk.",
         images: [
-            { src: "assets/images/keyboardFront.jpg", alt: "Keyboard planter viewed from the front" },
-            { src: "assets/images/keyboardSide.jpg", alt: "Side view of the keyboard planter" },
-            { src: "assets/images/keyboardSlant.jpg", alt: "Angled view of the keyboard planter" },
-            { src: "assets/images/monitor.jpg", alt: "Keyboard planter displayed beneath a monitor" }
+            { src: "assets/images/keyboardFront.png", alt: "Keyboard planter viewed from the front" },
+            { src: "assets/images/keyboardSide.png", alt: "Side view of the keyboard planter" },
+            { src: "assets/images/keyboardSlant.png", alt: "Angled view of the keyboard planter" },
+            { src: "assets/images/monitor.png", alt: "Keyboard planter displayed beneath a monitor" }
         ]
     }
 };

@@ -64,8 +64,9 @@ footer {
 .landing {
     grid-template-areas: 
     "header"
-    "main";
-    grid-template-rows: 200px 1fr;
+    "main"
+    "footer";
+    grid-template-rows: auto minmax(min-content, 1fr) auto;
     background-image:
         radial-gradient(ellipse at 50% 54%, rgba(253, 240, 230, 0.92) 0%, rgba(208, 225, 220, 0.28) 35%, transparent 68%),
         linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 55%, #fdf0e6 100%);
@@ -107,7 +108,7 @@ footer {
 
 /* || Home */
 .home {
-    grid-template-rows: auto 1fr auto;
+    grid-template-rows: auto minmax(min-content, 1fr) auto;
     background-image:
         radial-gradient(ellipse at 18% 55%, rgba(170, 226, 111, 0.2), transparent 42%),
         linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
@@ -184,10 +185,8 @@ footer {
 
 /* || About */
 .about {
-    grid-template-rows: auto 1fr auto;
-    height: 100vh;
-    min-height: 0;
-    overflow: hidden;
+    grid-template-rows: auto minmax(min-content, 1fr) auto;
+    min-height: 100vh;
     background-image:
         radial-gradient(ellipse at 32% 55%, rgba(241, 195, 110, 0.2), transparent 44%),
         linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 72%, #fdf0e6 100%);
@@ -239,7 +238,7 @@ footer {
 
 /* || Products */
 .products {
-    grid-template-rows: auto 1fr auto;
+    grid-template-rows: auto minmax(min-content, 1fr) auto;
     background-image:
         radial-gradient(ellipse at 82% 18%, rgba(170, 226, 111, 0.16), transparent 45%),
         linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
@@ -470,10 +469,8 @@ footer {
 
 /* ||Contacts */
 .contact {
-    grid-template-rows: auto minmax(0, 1fr) auto;
-    height: 100vh;
-    min-height: 0;
-    overflow: hidden;
+    grid-template-rows: auto minmax(min-content, 1fr) auto;
+    min-height: 100vh;
     background-image:
         radial-gradient(ellipse at 80% 52%, rgba(241, 195, 110, 0.18), transparent 42%),
         linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
@@ -629,7 +626,7 @@ footer {
 
     .home {
         min-height: 100svh;
-        grid-template-rows: auto minmax(0, 1fr) auto;
+        grid-template-rows: auto minmax(min-content, 1fr) auto;
     }
 
     .homeHeader h1 {
@@ -672,7 +669,7 @@ footer {
         height: auto;
         min-height: 100svh;
         overflow: visible;
-        grid-template-rows: auto 1fr auto;
+        grid-template-rows: auto minmax(min-content, 1fr) auto;
     }
 
     .aboutHeader h1 {
@@ -745,7 +742,7 @@ footer {
         height: auto;
         min-height: 100svh;
         overflow: visible;
-        grid-template-rows: auto 1fr auto;
+        grid-template-rows: auto minmax(min-content, 1fr) auto;
     }
 
     .contactHeader h1 {
