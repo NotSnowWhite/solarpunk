@@ -178,14 +178,14 @@ footer {
 }
 
 .aboutHeader h1 {
-    font-size: 6rem;
+    font-size: 4.5rem;
     display: flex;
     flex-direction: column;
-    margin: -4rem 0 0 6rem;
+    margin: -3rem 0 0 4.5rem;
 }
 
 .aboutHeader h1 span:last-child {
-    margin: -2rem 0 0 4rem;
+    margin: -1.5rem 0 0 3rem;
 }
 
 .aboutHeader nav {
@@ -205,20 +205,20 @@ footer {
 .aboutMain img {
     position: absolute;
     top: 50%;
-    left: 12rem;
+    left: 9rem;
     transform: translateY(-40%);
     object-fit: contain;
     width: auto;
-    height: 50rem;
-    max-width: 45%;
+    height: 37.5rem;
+    max-width: 33.75%;
 }
 
 .aboutCard {
     grid-column: 2;
-    font-size: 1.6rem;
+    font-size: 1.2rem;
     border: 1.7px solid #0b390b;
-    padding: 4rem 3rem;
-    margin: -10rem 3rem 0 0;
+    padding: 3rem 2.25rem;
+    margin: -7.5rem 2.25rem 0 0;
 }
 
 /* || Products */
@@ -241,10 +241,10 @@ footer {
 }
 
 .contactHeader h1 {
-    font-size: 6rem;
+    font-size: 4.5rem;
     display: flex;
     justify-content: center;
-    margin: 0 6rem;
+    margin: 0 4.5rem;
 }
 
 .contactMain {
@@ -256,7 +256,7 @@ footer {
     top: 44%;
     transform: translateY(-50%);
     position: absolute;
-    width: 45%;
+    width: 33.75%;
     height: auto;
     opacity: 0.8;
 }
@@ -266,12 +266,12 @@ footer {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 40vw;
-    font-size: 1.2rem;
+    width: 30vw;
+    font-size: .09rem;
     border: 1.7px solid #0b390b;
     border-radius: 30px;
-    padding: 3rem 2rem;
-    margin: 4rem auto 2rem auto;
+    padding: 2.25rem 1.5rem;
+    margin: 3rem auto 1.5rem auto;
     position: relative;
     z-index: 1;
 }
@@ -286,12 +286,12 @@ footer {
 .contactForm textarea {
     border: 1.7px solid #0b390b;
     border-radius: 30px;
-    padding: .5rem;
-    margin: .8rem 0;
+    padding: .37rem;
+    margin: .6rem 0;
 }
 
 .contactForm textarea {
-    min-height: 4rem;
+    min-height: 3rem;
     resize: none;
 }
 
@@ -299,7 +299,7 @@ footer {
     background-color: #AAE26F;
     border: 1.7px solid #0b390b;
     border-radius: 30px;
-    padding: .5rem 2rem;
-    margin-top: .5rem;
-    font-size: 1rem;
+    padding: .37rem 1.5rem;
+    margin-top: .36rem;
+    font-size: .75rem;
 }
