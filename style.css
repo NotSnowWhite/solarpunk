@@ -66,8 +66,7 @@ footer {
 .landing {
     grid-template-areas: 
     "header"
-    "main"
-    "footer";
+    "main";
     grid-template-rows: auto minmax(min-content, 1fr) auto;
     background-image:
         radial-gradient(ellipse at 50% 54%, rgba(253, 240, 230, 0.92) 0%, rgba(208, 225, 220, 0.28) 35%, transparent 68%),
@@ -106,6 +105,10 @@ footer {
     font-size: 1rem;
     padding: 1rem;
     border-radius: 50px;
+}
+
+.landing footer {
+    display: none;
 }
 
 /* || Home */
