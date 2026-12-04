@@ -113,6 +113,20 @@ footer {
         linear-gradient(135deg, #d0e1dc 0%, #d0e1dc 70%, #fdf0e6 100%);
 }
 
+.homeHeader,
+.aboutHeader,
+.contactHeader {
+    display: flex;
+    flex-direction: column;
+}
+
+.homeHeader nav,
+.aboutHeader nav,
+.contactHeader nav {
+    order: -1;
+    align-self: flex-end;
+}
+
 .homeMain {
     grid-area: main;
     display: flex;
